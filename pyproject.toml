@@ -1,0 +1,12 @@
+[project]
+name = "deepagents-test"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "deepagents>=0.6.1",
+    "langchain-openai>=1.2.1",
+    "langfuse>=4.7.1",
+    "python-dotenv>=1.2.2",
+]
